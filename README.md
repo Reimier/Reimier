@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+I’m Reimier Reyes, a 21-year-old Web Developer and Designer based in the Philippines. I specialize in creating modern, user-friendly web applications that blend clean design with purposeful functionality. I love building digital experiences that are both visually striking and intuitive to use.
+
+My Tech Stack:
+- React
+- Javascript
+- Node.js
+- Firebase
+- REST API's
+- Figma
+
 <!--
 **Reimier/Reimier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

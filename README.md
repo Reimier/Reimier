@@ -8,6 +8,8 @@ My Tech Stack:
 - Node.js
 - Firebase
 - REST API's
+- Git
+- GitHub
 - Figma
 
 <!--

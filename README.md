@@ -5,12 +5,14 @@ I’m Reimier Reyes, a 21-year-old Web Developer and Designer based in the Phili
 My Tech Stack:
 - React
 - Javascript
+- Vite
 - Node.js
 - Firebase
 - REST API's
 - Git
 - GitHub
 - Figma
+- npm
 
 <!--
 **Reimier/Reimier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

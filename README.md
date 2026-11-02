@@ -4,6 +4,7 @@ I’m Reimier Reyes, a 21-year-old Web Developer and Designer based in the Phili
 
 My Tech Stack:
 - React
+- Python
 - Javascript
 - Vite
 - Node.js
